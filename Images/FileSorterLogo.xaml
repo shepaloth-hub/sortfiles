@@ -1,0 +1,91 @@
+<ResourceDictionary 
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <DrawingImage x:Key="FileSorterLogoDrawing">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <!-- Clouds -->
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 L500,0 L500,500 L0,500 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Thickness="0" Brush="Transparent"/>
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                
+                <!-- Small Cloud -->
+                <GeometryDrawing Brush="Transparent" Geometry="M320,120 C320,110 325,105 335,105 C345,105 350,110 350,120 C350,130 355,135 365,135 C375,135 380,130 380,120 C380,110 385,105 395,105 C405,105 410,110 410,120 C410,130 405,135 395,135 C385,135 380,140 380,150 C380,160 375,165 365,165 C355,165 350,160 350,150 C350,140 345,135 335,135 C325,135 320,130 320,120 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Thickness="3" Brush="#333333"/>
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                
+                <!-- Large Cloud -->
+                <GeometryDrawing Brush="Transparent" Geometry="M450,170 C450,160 455,155 465,155 C475,155 480,160 480,170 C480,180 485,185 495,185 C505,185 510,180 510,170 C510,160 515,155 525,155 C535,155 540,160 540,170 C540,180 535,185 525,185 C515,185 510,190 510,200 C510,210 505,215 495,215 C485,215 480,210 480,200 C480,190 475,185 465,185 C455,185 450,180 450,170 Z">
+                    <GeometryDrawing.Pen>
+                        <Pen Thickness="3" Brush="#333333"/>
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                
+                <!-- Machine Base (Blue Box) -->
+                <GeometryDrawing Brush="#4A9FD8" Geometry="M250,300 L400,300 L400,450 L250,450 Z"/>
+                
+                <!-- Machine Details (Orange Accents) -->
+                <GeometryDrawing Brush="#FFA94D" Geometry="M250,300 L230,320 L230,470 L250,450 Z"/>
+                <GeometryDrawing Brush="#FFA94D" Geometry="M400,300 L420,320 L420,470 L400,450 Z"/>
+                <GeometryDrawing Brush="#FFA94D" Geometry="M250,450 L230,470 L400,470 L420,470 Z"/>
+                
+                <!-- Conveyor Belt -->
+                <GeometryDrawing Brush="#A0D8FF" Geometry="M180,400 L250,400 L250,450 L180,450 Z"/>
+                
+                <!-- Conveyor Belt Details -->
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Thickness="2" Brush="White"/>
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <GeometryGroup>
+                            <LineGeometry StartPoint="190,425" EndPoint="200,425"/>
+                            <LineGeometry StartPoint="210,425" EndPoint="220,425"/>
+                            <LineGeometry StartPoint="230,425" EndPoint="240,425"/>
+                        </GeometryGroup>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                
+                <!-- Output Slot (Orange) -->
+                <GeometryDrawing Brush="#FFA94D" Geometry="M400,350 L450,370 L450,420 L400,400 Z"/>
+                
+                <!-- Machine Window -->
+                <GeometryDrawing Brush="#A0D8FF" Geometry="M330,350 L370,350 L370,390 L330,390 Z"/>
+                
+                <!-- Window Details -->
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Thickness="2" Brush="White"/>
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <GeometryGroup>
+                            <LineGeometry StartPoint="340,360" EndPoint="340,380"/>
+                            <LineGeometry StartPoint="350,360" EndPoint="350,380"/>
+                            <LineGeometry StartPoint="360,360" EndPoint="360,380"/>
+                        </GeometryGroup>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                
+                <!-- Lever/Handle (Orange) -->
+                <GeometryDrawing Brush="#FFA94D" Geometry="M320,250 C320,240 330,230 340,230 C350,230 360,240 360,250 L360,300 L320,300 Z"/>
+                
+                <!-- Lever Base -->
+                <GeometryDrawing Brush="#FFA94D" Geometry="M310,300 L370,300 L370,320 L310,320 Z"/>
+                
+                <!-- Documents on Conveyor -->
+                <GeometryDrawing Brush="White" Geometry="M200,380 L220,380 L220,400 L200,400 Z"/>
+                <GeometryDrawing Brush="White" Geometry="M230,380 L250,380 L250,400 L230,400 Z"/>
+                
+                <!-- Output Documents Indicator (Orange) -->
+                <GeometryDrawing Brush="#FFA94D" Geometry="M420,350 L430,350 L430,360 L420,360 Z"/>
+                <GeometryDrawing Brush="#FFA94D" Geometry="M420,370 L430,370 L430,380 L420,380 Z"/>
+                <GeometryDrawing Brush="#FFA94D" Geometry="M420,390 L430,390 L430,400 L420,400 Z"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+</ResourceDictionary>

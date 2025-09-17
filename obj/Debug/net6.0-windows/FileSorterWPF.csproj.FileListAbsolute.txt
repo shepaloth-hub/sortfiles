@@ -1,0 +1,56 @@
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\FileSorterWPF.exe
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\FileSorterWPF.deps.json
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\FileSorterWPF.runtimeconfig.json
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\FileSorterWPF.pdb
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF_MarkupCompile.cache
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF_MarkupCompile.lref
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.g.resources
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.AssemblyInfoInputs.cache
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.AssemblyInfo.cs
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.csproj.CoreCompileInputs.cache
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\refint\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.pdb
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.genruntimeconfig.cache
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\ref\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\MaterialDesignColors.dll
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF.csproj.AssemblyReference.cache
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\App.baml
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSort.96D0240B.Up2Date
+C:\Users\Rezan\Desktop\files\bin\Debug\net6.0-windows\Images\filesss.gif
+C:\Users\Rezan\Desktop\files\obj\Debug\net6.0-windows\FileSorterWPF_Content.g.cs
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\Images\filesss.gif
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\FileSorterWPF.exe
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\FileSorterWPF.deps.json
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\FileSorterWPF.runtimeconfig.json
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\FileSorterWPF.pdb
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\MaterialDesignColors.dll
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\Rezan\Desktop\files - Copy (2)\bin\Debug\net6.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.csproj.AssemblyReference.cache
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF_Content.g.cs
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF_MarkupCompile.cache
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF_MarkupCompile.lref
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\App.baml
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.g.resources
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.AssemblyInfoInputs.cache
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.AssemblyInfo.cs
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.csproj.CoreCompileInputs.cache
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSort.96D0240B.Up2Date
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\refint\FileSorterWPF.dll
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.pdb
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\FileSorterWPF.genruntimeconfig.cache
+C:\Users\Rezan\Desktop\files - Copy (2)\obj\Debug\net6.0-windows\ref\FileSorterWPF.dll
